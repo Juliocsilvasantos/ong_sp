@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Ambiental - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="ong_ambiental.html">Ambiental</a></li>
+                    <li><a href="ong_educacional.html">Educacional</a></li>
+                    <li><a href="ong_saude.html">Saúde</a></li>
+                    <li><a href="dados_pessoais.html" id="linkDadosPessoais">Meus Dados</a></li>
+                    <li><a href="adm.html" id="linkAdmin" style="display: none;">Administrador</a></li>
+                    <li><a href="login.html" class="btn-destaque" id="btnLoginHeader">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <h1 class="text-center">🌱 ONG Ambiental</h1>
+            
+            <div id="alertContainer"></div>
+            
+            <h2>O que é?</h2>
+            <p>
+                As ONGs Ambientais são organizações dedicadas à preservação do meio ambiente, 
+                conservação da biodiversidade e promoção da sustentabilidade. Elas trabalham 
+                para proteger nosso planeta através de ações práticas e conscientização.
+            </p>
+            
+            <h2>Para que serve?</h2>
+            <p>
+                Essas organizações atuam na proteção de ecossistemas, reflorestamento, 
+                educação ambiental, combate à poluição e promoção de práticas sustentáveis 
+                que garantem um futuro melhor para as próximas gerações.
+            </p>
+            
+            <h2>🌟 Projetos Atuais</h2>
+            
+            <div class="cards-grid">
+                <div class="card card-ambiental">
+                    <h3>🌳 Reflorestamento Urbano</h3>
+                    <p>
+                        Plantio de árvores nativas em áreas urbanas de São Paulo, 
+                        criando corredores verdes e melhorando a qualidade do ar. 
+                        Participe e ajude a plantar 10 mil árvores até 2026!
+                    </p>
+                </div>
+                
+                <div class="card card-ambiental">
+                    <h3>♻️ Reciclagem Comunitária</h3>
+                    <p>
+                        Programa de coleta seletiva e educação para reciclagem em 
+                        comunidades carentes. Transforme lixo em oportunidade e 
+                        ajude a reduzir 200 toneladas de resíduos por ano.
+                    </p>
+                </div>
+                
+                <div class="card card-ambiental">
+                    <h3>💧 Limpeza de Rios</h3>
+                    <p>
+                        Mutirões mensais de limpeza e despoluição dos rios Tietê 
+                        e Pinheiros. Junte-se a nós e contribua para a recuperação 
+                        dos principais rios de São Paulo.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-success btn-block" id="btnInscrever" style="max-width: 400px; margin: 0 auto;">
+                    ✅ Inscreva-se na ONG Ambiental
+                </button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/ong.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            configurarPaginaOng('Ong Ambiental', 'Ambiental');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ONG-SP - Conectando voluntários com ONGs em São Paulo">
+    <meta name="author" content="Desenvolvedor Web - São Paulo, SP">
+    <title>ONG-SP - Faça a Diferença em São Paulo</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- ===== HEADER (Cabeçalho) ===== -->
+    <header>
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                🤝 ONG-SP
+            </a>
+            
+            <!-- Botão de menu mobile -->
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            
+            <!-- Navegação -->
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="ong_ambiental.html">Ambiental</a></li>
+                    <li><a href="ong_educacional.html">Educacional</a></li>
+                    <li><a href="ong_saude.html">Saúde</a></li>
+                    <li><a href="dados_pessoais.html" id="linkDadosPessoais">Meus Dados</a></li>
+                    <li><a href="adm.html" id="linkAdmin" style="display: none;">Administrador</a></li>
+                    <li><a href="login.html" class="btn-destaque" id="btnLoginHeader">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ===== MAIN (Conteúdo Principal) ===== -->
+    <main>
+        <!-- Seção Hero (Principal) -->
+        <section class="container text-center">
+            <h1>✨ Bem-vindo ao ONG-SP</h1>
+            <p style="font-size: 1.25rem; margin-bottom: 2rem; color: #4b5563;">
+                Conectando pessoas com ONGs para transformar São Paulo através da solidariedade e do voluntariado.
+            </p>
+            
+            <!-- Mensagem de boas-vindas personalizada -->
+            <div id="mensagemBoasVindas" class="alert alert-info" style="display: none;">
+                <!-- Será preenchido via JavaScript -->
+            </div>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+                <a href="cadastro.html" class="btn btn-primary" id="btnCadastroHero">
+                    📝 Cadastre-se Gratuitamente
+                </a>
+                <a href="#sobre" class="btn btn-secondary">
+                    📖 Saiba Mais
+                </a>
+            </div>
+        </section>
+        
+        <!-- Seção Sobre o Projeto -->
+        <section class="container" id="sobre">
+            <h2>🎯 Nosso Objetivo</h2>
+            <p>
+                O <strong>ONG-SP</strong> é uma plataforma criada para <strong>unir pessoas dispostas a fazer o bem</strong> 
+                com organizações não governamentais que atuam no Estado de São Paulo.
+            </p>
+            <p>
+                Acreditamos que <strong>juntos somos mais fortes</strong> e que cada ação de voluntariado, 
+                por menor que seja, contribui para tornar nossa sociedade mais justa, 
+                sustentável e saudável.
+            </p>
+            <p>
+                Nossa missão é <strong>facilitar a conexão</strong> entre você, que deseja ser voluntário, 
+                e as ONGs que precisam de pessoas comprometidas com a transformação social.
+            </p>
+            
+            <div style="background-color: #dbeafe; padding: 1.5rem; border-radius: 0.5rem; margin-top: 1.5rem; border-left: 4px solid #3b82f6;">
+                <strong>💙 Por que participar?</strong>
+                <ul style="margin-top: 0.5rem; padding-left: 1.5rem;">
+                    <li>Contribua para causas que fazem a diferença</li>
+                    <li>Desenvolva novas habilidades e experiências</li>
+                    <li>Conheça pessoas engajadas e solidárias</li>
+                    <li>Ajude a construir um São Paulo melhor para todos</li>
+                </ul>
+            </div>
+        </section>
+        
+        <!-- Cards das ONGs -->
+        <section class="container">
+            <h2 class="text-center">🌟 Áreas de Atuação</h2>
+            <p class="text-center" style="margin-bottom: 2rem;">
+                Escolha a área que mais combina com você e comece a fazer a diferença hoje mesmo!
+            </p>
+            
+            <div class="cards-grid">
+                <!-- Card ONG Ambiental -->
+                <div class="card card-ambiental">
+                    <span class="card-icon">🌱</span>
+                    <h3 class="card-title">ONG Ambiental</h3>
+                    <p class="card-description">
+                        Participe de projetos de preservação ambiental, reflorestamento, 
+                        educação ecológica e sustentabilidade. Ajude a cuidar do nosso planeta!
+                    </p>
+                    <a href="ong_ambiental.html" class="btn btn-success btn-block">
+                        Conhecer Projetos Ambientais
+                    </a>
+                </div>
+                
+                <!-- Card ONG Educacional -->
+                <div class="card card-educacional">
+                    <span class="card-icon">📚</span>
+                    <h3 class="card-title">ONG Educacional</h3>
+                    <p class="card-description">
+                        Contribua com a educação de crianças, jovens e adultos. Seja mentor, 
+                        professor voluntário ou apoie projetos de inclusão digital e cultural.
+                    </p>
+                    <a href="ong_educacional.html" class="btn btn-primary btn-block" style="background-color: var(--cor-educacao);">
+                        Conhecer Projetos Educacionais
+                    </a>
+                </div>
+                
+                <!-- Card ONG Saúde -->
+                <div class="card card-saude">
+                    <span class="card-icon">❤️</span>
+                    <h3 class="card-title">ONG Saúde</h3>
+                    <p class="card-description">
+                        Ajude em campanhas de saúde, apoio a pacientes, doação de sangue, 
+                        conscientização e muito mais. Sua ajuda salva vidas!
+                    </p>
+                    <a href="ong_saude.html" class="btn btn-danger btn-block">
+                        Conhecer Projetos de Saúde
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção Como Funciona -->
+        <section class="container">
+            <h2 class="text-center">📋 Como Funciona</h2>
+            
+            <div class="cards-grid">
+                <div class="card" style="border-top: 4px solid #3b82f6;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">1️⃣</span>
+                    <h3 style="color: #3b82f6;">Cadastre-se</h3>
+                    <p>
+                        Crie sua conta gratuitamente informando seus dados pessoais 
+                        e áreas de interesse para voluntariado.
+                    </p>
+                </div>
+                
+                <div class="card" style="border-top: 4px solid #3b82f6;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">2️⃣</span>
+                    <h3 style="color: #3b82f6;">Escolha uma ONG</h3>
+                    <p>
+                        Navegue pelas áreas (Ambiental, Educacional ou Saúde) e 
+                        escolha a que mais combina com seus valores.
+                    </p>
+                </div>
+                
+                <div class="card" style="border-top: 4px solid #3b82f6;">
+                    <span style="font-size: 2rem; display: block; margin-bottom: 1rem;">3️⃣</span>
+                    <h3 style="color: #3b82f6;">Inscreva-se</h3>
+                    <p>
+                        Clique em "Inscreva-se" no projeto escolhido e aguarde o 
+                        contato das ONGs parceiras com as próximas etapas!
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call to Action Final -->
+        <section class="container text-center" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white;">
+            <h2 style="color: white;">🚀 Pronto para Fazer a Diferença?</h2>
+            <p style="font-size: 1.1rem; color: rgba(255,255,255,0.9);">
+                Junte-se a centenas de voluntários que já estão transformando São Paulo!
+            </p>
+            <a href="cadastro.html" class="btn" style="background-color: white; color: #2563eb; margin-top: 1rem;" id="btnCadastroFinal">
+                ✨ Comece Agora - É Grátis!
+            </a>
+        </section>
+    </main>
+    
+    <!-- ===== FOOTER (Rodapé) ===== -->
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ em São Paulo, SP</p>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="./js/main.js"></script>
+    <script>
+        // ===== CÓDIGO ESPECÍFICO DA LANDING PAGE =====
+        
+        /**
+         * Verifica se o usuário está logado e personaliza a página
+         */
+        async function verificarSessaoEPersonalizar() {
+            const sessao = await verificarSessao();
+            
+            if (sessao.logado) {
+                // Mostrar mensagem de boas-vindas
+                const mensagemDiv = document.getElementById('mensagemBoasVindas');
+                mensagemDiv.innerHTML = `
+                    <strong>👋 Olá, ${sessao.usuario.nome_completo}!</strong><br>
+                    Que bom ter você de volta! Explore nossos projetos e faça a diferença hoje.
+                `;
+                mensagemDiv.style.display = 'block';
+                
+                // Alterar botões de cadastro para "Explorar Projetos"
+                const btnCadastroHero = document.getElementById('btnCadastroHero');
+                const btnCadastroFinal = document.getElementById('btnCadastroFinal');
+                
+                if (btnCadastroHero) {
+                    btnCadastroHero.textContent = '🌟 Explorar Projetos';
+                    btnCadastroHero.href = '#sobre';
+                }
+                
+                if (btnCadastroFinal) {
+                    btnCadastroFinal.textContent = '🌟 Ver Todas as ONGs';
+                    btnCadastroFinal.href = '#sobre';
+                }
+            }
+        }
+        
+        // Executar ao carregar a página
+        document.addEventListener('DOMContentLoaded', verificarSessaoEPersonalizar);
+    </script>
+</body>
+</html>

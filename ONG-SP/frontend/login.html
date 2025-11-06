@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas do documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de login do sistema ONG-SP">
+    <meta name="author" content="Desenvolvedor Web - São Paulo, SP">
+    <title>Login - ONG-SP</title>
+    
+    <!-- Importar CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- ===== CABEÇALHO (HEADER) ===== -->
+    <header>
+        <div class="header-container">
+            <!-- Logo do sistema -->
+            <a href="index.html" class="logo">
+                🤝 ONG-SP
+            </a>
+            
+            <!-- Botão de menu mobile -->
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            
+            <!-- Menu de navegação -->
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="cadastro.html">Cadastre-se</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ===== CONTEÚDO PRINCIPAL (MAIN) ===== -->
+    <main>
+        <!-- Container do formulário de login -->
+        <div class="form-container">
+            <div class="container">
+                <!-- Título da página -->
+                <h1 class="text-center">🔐 Login</h1>
+                <p class="text-center">Entre com sua conta para acessar o sistema</p>
+                
+                <!-- Container para exibir mensagens de alerta (sucesso/erro) -->
+                <div id="alertContainer"></div>
+                
+                <!-- Formulário de login -->
+                <form id="formLogin">
+                    <!-- Campo de e-mail -->
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email"
+                            required 
+                            placeholder="seu@email.com"
+                            autocomplete="email"
+                        >
+                    </div>
+                    
+                    <!-- Campo de senha -->
+                    <div class="form-group">
+                        <label for="senha">Senha</label>
+                        <input 
+                            type="password" 
+                            id="senha" 
+                            name="senha"
+                            required 
+                            placeholder="Sua senha"
+                            autocomplete="current-password"
+                        >
+                    </div>
+                    
+                    <!-- Botão de submeter o formulário -->
+                    <button type="submit" class="btn btn-primary btn-block" id="btnLogin">
+                        Entrar
+                    </button>
+                </form>
+                
+                <!-- Link para página de cadastro -->
+                <p class="text-center mt-3">
+                    Não tem uma conta? 
+                    <a href="cadastro.html" style="color: var(--cor-primaria); font-weight: 600;">
+                        Cadastre-se aqui
+                    </a>
+                </p>
+            </div>
+        </div>
+    </main>
+    
+    <!-- ===== RODAPÉ (FOOTER) ===== -->
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ em São Paulo, SP</p>
+    </footer>
+    
+    <!-- ===== IMPORTAR ARQUIVOS JAVASCRIPT ===== -->
+    <!-- Primeiro carrega o arquivo principal com funções compartilhadas -->
+    <script src="./js/main.js"></script>
+    <!-- Depois carrega o arquivo específico da página de login -->
+    <script src="./js/login.js"></script>
+</body>
+</html>

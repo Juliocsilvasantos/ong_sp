@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Educacional - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="ong_ambiental.html">Ambiental</a></li>
+                    <li><a href="ong_educacional.html">Educacional</a></li>
+                    <li><a href="ong_saude.html">Saúde</a></li>
+                    <li><a href="dados_pessoais.html" id="linkDadosPessoais">Meus Dados</a></li>
+                    <li><a href="adm.html" id="linkAdmin" style="display: none;">Administrador</a></li>
+                    <li><a href="login.html" class="btn-destaque" id="btnLoginHeader">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <h1 class="text-center">📚 ONG Educacional</h1>
+            
+            <div id="alertContainer"></div>
+            
+            <h2>O que é?</h2>
+            <p>
+                As ONGs Educacionais são organizações focadas em promover educação de 
+                qualidade, inclusão social através do conhecimento e desenvolvimento 
+                de habilidades para crianças, jovens e adultos em situação de vulnerabilidade.
+            </p>
+            
+            <h2>Para que serve?</h2>
+            <p>
+                Essas organizações trabalham para garantir acesso à educação, reforço escolar, 
+                alfabetização de adultos, inclusão digital, cursos profissionalizantes e 
+                atividades culturais que transformam vidas através do conhecimento.
+            </p>
+            
+            <h2>🌟 Projetos Atuais</h2>
+            
+            <div class="cards-grid">
+                <div class="card card-educacional">
+                    <h3>👨‍🏫 Reforço Escolar Comunitário</h3>
+                    <p>
+                        Aulas gratuitas de reforço para estudantes do ensino fundamental 
+                        em comunidades carentes. Ajude 500 crianças a melhorarem seu 
+                        desempenho escolar e descobrirem o prazer de aprender!
+                    </p>
+                </div>
+                
+                <div class="card card-educacional">
+                    <h3>💻 Inclusão Digital</h3>
+                    <p>
+                        Curso de informática básica e introdução à programação para 
+                        jovens de baixa renda. Prepare 300 jovens para o mercado de 
+                        trabalho digital e promova igualdade de oportunidades.
+                    </p>
+                </div>
+                
+                <div class="card card-educacional">
+                    <h3>📖 Biblioteca Móvel</h3>
+                    <p>
+                        Leve livros e o hábito da leitura para periferias e comunidades 
+                        sem acesso a bibliotecas. Contribua para formar 1000 novos 
+                        leitores apaixonados por literatura!
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-primary btn-block" id="btnInscrever" style="max-width: 400px; margin: 0 auto; background-color: var(--cor-educacao);">
+                    ✅ Inscreva-se na ONG Educacional
+                </button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/ong.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            configurarPaginaOng('Ong Educacional', 'Educacional');
+        });
+    </script>
+</body>
+</html>

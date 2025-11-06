@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="dados_pessoais.html">Meus Dados</a></li>
+                    <li><a href="adm.html">Administrador</a></li>
+                    <li><a href="#" class="btn-destaque" id="btnLoginHeader">Sair</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <h1 class="text-center">🔧 Painel Administrativo</h1>
+            <p class="text-center">Gerencie e visualize todos os usuários cadastrados</p>
+            
+            <div id="alertContainer"></div>
+            
+            <div class="filtros-container">
+                <div class="form-group">
+                    <label for="filtroNome">Buscar por nome</label>
+                    <input type="text" id="filtroNome" placeholder="Digite o nome...">
+                </div>
+                
+                <div class="form-group">
+                    <label for="filtroCidade">Filtrar por cidade</label>
+                    <input type="text" id="filtroCidade" placeholder="Digite a cidade...">
+                </div>
+                
+                <div class="form-group">
+                    <label for="filtroOng">Filtrar por ONG</label>
+                    <select id="filtroOng">
+                        <option value="">Todas as ONGs</option>
+                        <option value="Ong Ambiental">Ong Ambiental</option>
+                        <option value="Ong Educacional">Ong Educacional</option>
+                        <option value="Ong Saúde">Ong Saúde</option>
+                    </select>
+                </div>
+                
+                <div class="form-group" style="display: flex; align-items: flex-end;">
+                    <button class="btn btn-primary" id="btnFiltrar" style="width: 100%;">
+                        🔍 Aplicar Filtros
+                    </button>
+                </div>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="card" style="border-top: 4px solid var(--cor-primaria);">
+                    <h3 style="color: var(--cor-primaria);">👥 Total de Usuários</h3>
+                    <p style="font-size: 2.5rem; font-weight: bold; text-align: center; margin: 0;" id="totalUsuarios">
+                        0
+                    </p>
+                </div>
+                
+                <div class="card card-ambiental">
+                    <h3 style="color: var(--cor-secundaria);">🌱 ONG Ambiental</h3>
+                    <p style="font-size: 2.5rem; font-weight: bold; text-align: center; margin: 0;" id="totalAmbiental">
+                        0
+                    </p>
+                </div>
+                
+                <div class="card card-educacional">
+                    <h3 style="color: var(--cor-educacao);">📚 ONG Educacional</h3>
+                    <p style="font-size: 2.5rem; font-weight: bold; text-align: center; margin: 0;" id="totalEducacional">
+                        0
+                    </p>
+                </div>
+                
+                <div class="card card-saude">
+                    <h3 style="color: var(--cor-saude);">❤️ ONG Saúde</h3>
+                    <p style="font-size: 2.5rem; font-weight: bold; text-align: center; margin: 0;" id="totalSaude">
+                        0
+                    </p>
+                </div>
+            </div>
+            
+            <div class="table-container">
+                <table id="tabelaUsuarios">
+                    <thead>
+                        <tr>
+                            <th>Nome Completo</th>
+                            <th>E-mail</th>
+                            <th>Celular</th>
+                            <th>Cidade</th>
+                            <th>Endereço</th>
+                            <th>Bairro</th>
+                            <th>ONG</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpoTabela">
+                        <tr>
+                            <td colspan="7" style="text-align: center; padding: 2rem;">
+                                Carregando dados...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/adm.js"></script>
+</body>
+</html>

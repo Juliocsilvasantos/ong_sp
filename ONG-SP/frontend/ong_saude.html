@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Saúde - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="ong_ambiental.html">Ambiental</a></li>
+                    <li><a href="ong_educacional.html">Educacional</a></li>
+                    <li><a href="ong_saude.html">Saúde</a></li>
+                    <li><a href="dados_pessoais.html" id="linkDadosPessoais">Meus Dados</a></li>
+                    <li><a href="adm.html" id="linkAdmin" style="display: none;">Administrador</a></li>
+                    <li><a href="login.html" class="btn-destaque" id="btnLoginHeader">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <h1 class="text-center">❤️ ONG Saúde</h1>
+            
+            <div id="alertContainer"></div>
+            
+            <h2>O que é?</h2>
+            <p>
+                As ONGs de Saúde são organizações que trabalham para promover o bem-estar, 
+                prevenir doenças, apoiar pacientes e suas famílias, e garantir acesso a 
+                cuidados básicos de saúde para populações vulneráveis.
+            </p>
+            
+            <h2>Para que serve?</h2>
+            <p>
+                Essas organizações atuam em campanhas de prevenção, apoio a pacientes 
+                com doenças crônicas, doação de sangue, saúde mental, nutrição e 
+                orientação médica, salvando e melhorando a qualidade de vida de milhares.
+            </p>
+            
+            <h2>🌟 Projetos Atuais</h2>
+            
+            <div class="cards-grid">
+                <div class="card card-saude">
+                    <h3>🩸 Campanha de Doação de Sangue</h3>
+                    <p>
+                        Organize e participe de campanhas mensais de doação de sangue 
+                        em hospitais públicos. Ajude a salvar até 200 vidas por mês 
+                        através deste gesto simples e solidário!
+                    </p>
+                </div>
+                
+                <div class="card card-saude">
+                    <h3>🧠 Apoio à Saúde Mental</h3>
+                    <p>
+                        Grupos de apoio e terapia comunitária para pessoas em situação 
+                        de vulnerabilidade emocional. Ofereça suporte a 150 pessoas 
+                        que enfrentam depressão, ansiedade e outros desafios.
+                    </p>
+                </div>
+                
+                <div class="card card-saude">
+                    <h3>🏥 Visitas Hospitalares</h3>
+                    <p>
+                        Leve conforto, alegria e companhia a pacientes internados em 
+                        hospitais públicos. Transforme o dia de 500 pacientes por mês 
+                        com sua presença e cuidado!
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-3">
+                <button class="btn btn-danger btn-block" id="btnInscrever" style="max-width: 400px; margin: 0 auto;">
+                    ✅ Inscreva-se na ONG Saúde
+                </button>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/ong.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            configurarPaginaOng('Ong Saúde', 'Saúde');
+        });
+    </script>
+</body>
+</html>

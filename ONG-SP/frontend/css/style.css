@@ -1,0 +1,819 @@
+/* =============================================
+   ARQUIVO: style.css
+   Descrição: Estilos principais do sistema ONG-SP
+   Autor: Desenvolvedor Web - São Paulo, SP
+   Data: 2025-11-05
+   ============================================= */
+
+/* =============================================
+   RESET E CONFIGURAÇÕES GLOBAIS
+   ============================================= */
+
+/* Reset básico para remover estilos padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Definir variáveis CSS para cores e espaçamentos */
+:root {
+    /* Cores principais */
+    --cor-primaria: #2563eb;           /* Azul principal */
+    --cor-primaria-escura: #1e40af;    /* Azul escuro */
+    --cor-secundaria: #10b981;          /* Verde (Ambiental) */
+    --cor-educacao: #f59e0b;            /* Laranja (Educacional) */
+    --cor-saude: #ef4444;               /* Vermelho (Saúde) */
+    
+    /* Cores neutras */
+    --cor-fundo: #f9fafb;
+    --cor-branco: #ffffff;
+    --cor-texto: #1f2937;
+    --cor-texto-claro: #6b7280;
+    --cor-borda: #e5e7eb;
+    
+    /* Cores de status */
+    --cor-sucesso: #10b981;
+    --cor-erro: #ef4444;
+    --cor-aviso: #f59e0b;
+    --cor-info: #3b82f6;
+    
+    /* Sombras */
+    --sombra-pequena: 0 1px 3px rgba(0,0,0,0.1);
+    --sombra-media: 0 4px 6px rgba(0,0,0,0.1);
+    --sombra-grande: 0 10px 25px rgba(0,0,0,0.15);
+    
+    /* Espaçamentos */
+    --espacamento-xs: 0.25rem;  /* 4px */
+    --espacamento-sm: 0.5rem;   /* 8px */
+    --espacamento-md: 1rem;     /* 16px */
+    --espacamento-lg: 1.5rem;   /* 24px */
+    --espacamento-xl: 2rem;     /* 32px */
+    --espacamento-2xl: 3rem;    /* 48px */
+    
+    /* Bordas */
+    --raio-borda: 0.5rem;       /* 8px */
+    --raio-borda-grande: 1rem;  /* 16px */
+    
+    /* Transições */
+    --transicao-rapida: 0.2s ease;
+    --transicao-normal: 0.3s ease;
+    --transicao-lenta: 0.5s ease;
+}
+
+/* Estilos base do body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =============================================
+   HEADER E NAVEGAÇÃO
+   ============================================= */
+
+/* Cabeçalho principal */
+header {
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-primaria-escura) 100%);
+    color: var(--cor-branco);
+    padding: var(--espacamento-md) 0;
+    box-shadow: var(--sombra-media);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Container do header */
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--espacamento-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--espacamento-md);
+}
+
+/* Logo */
+.logo {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: var(--cor-branco);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: var(--espacamento-sm);
+    transition: transform var(--transicao-rapida);
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* Navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--espacamento-lg);
+    align-items: center;
+}
+
+nav ul li a {
+    color: var(--cor-branco);
+    text-decoration: none;
+    font-weight: 500;
+    padding: var(--espacamento-sm) var(--espacamento-md);
+    border-radius: var(--raio-borda);
+    transition: all var(--transicao-rapida);
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Botão especial no menu (ex: Login) */
+nav ul li a.btn-destaque {
+    background-color: var(--cor-branco);
+    color: var(--cor-primaria);
+    font-weight: 600;
+}
+
+nav ul li a.btn-destaque:hover {
+    background-color: #f3f4f6;
+    transform: translateY(-2px);
+}
+
+/* Menu mobile (hambúrguer) */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cor-branco);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: var(--espacamento-sm);
+}
+
+/* =============================================
+   CONTAINER PRINCIPAL
+   ============================================= */
+
+/* Container de conteúdo */
+main {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: var(--espacamento-2xl) var(--espacamento-md);
+}
+
+/* Container de seção */
+.container {
+    background-color: var(--cor-branco);
+    border-radius: var(--raio-borda-grande);
+    padding: var(--espacamento-2xl);
+    box-shadow: var(--sombra-media);
+    margin-bottom: var(--espacamento-xl);
+}
+
+/* =============================================
+   TIPOGRAFIA
+   ============================================= */
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espacamento-lg);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espacamento-md);
+    line-height: 1.3;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+    margin-bottom: var(--espacamento-md);
+}
+
+p {
+    margin-bottom: var(--espacamento-md);
+    color: var(--cor-texto-claro);
+}
+
+/* =============================================
+   FORMULÁRIOS
+   ============================================= */
+
+/* Container de formulário */
+.form-container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Grupo de input (label + campo) */
+.form-group {
+    margin-bottom: var(--espacamento-lg);
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    color: var(--cor-texto);
+    margin-bottom: var(--espacamento-sm);
+    font-size: 0.95rem;
+}
+
+/* Inputs e selects */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: var(--espacamento-md);
+    border: 2px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all var(--transicao-rapida);
+    background-color: var(--cor-branco);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+input:disabled {
+    background-color: #f3f4f6;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Placeholders */
+::placeholder {
+    color: #9ca3af;
+}
+
+/* =============================================
+   BOTÕES
+   ============================================= */
+
+/* Botão base */
+.btn {
+    display: inline-block;
+    padding: var(--espacamento-md) var(--espacamento-xl);
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--raio-borda);
+    cursor: pointer;
+    transition: all var(--transicao-rapida);
+    font-family: inherit;
+}
+
+/* Botão primário (principal) */
+.btn-primary {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+}
+
+.btn-primary:hover {
+    background-color: var(--cor-primaria-escura);
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-media);
+}
+
+/* Botão secundário */
+.btn-secondary {
+    background-color: #6b7280;
+    color: var(--cor-branco);
+}
+
+.btn-secondary:hover {
+    background-color: #4b5563;
+    transform: translateY(-2px);
+}
+
+/* Botão de sucesso */
+.btn-success {
+    background-color: var(--cor-sucesso);
+    color: var(--cor-branco);
+}
+
+.btn-success:hover {
+    background-color: #059669;
+    transform: translateY(-2px);
+}
+
+/* Botão de perigo */
+.btn-danger {
+    background-color: var(--cor-erro);
+    color: var(--cor-branco);
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* Botão full width */
+.btn-block {
+    width: 100%;
+    display: block;
+}
+
+/* Botão desabilitado */
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* =============================================
+   CARDS
+   ============================================= */
+
+/* Grid de cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--espacamento-xl);
+    margin-top: var(--espacamento-xl);
+}
+
+/* Card individual */
+.card {
+    background-color: var(--cor-branco);
+    border-radius: var(--raio-borda-grande);
+    padding: var(--espacamento-xl);
+    box-shadow: var(--sombra-pequena);
+    transition: all var(--transicao-normal);
+    border: 2px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-grande);
+    border-color: var(--cor-primaria);
+}
+
+/* Ícone do card */
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: var(--espacamento-md);
+    display: block;
+}
+
+/* Título do card */
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espacamento-md);
+}
+
+/* Descrição do card */
+.card-description {
+    color: var(--cor-texto-claro);
+    margin-bottom: var(--espacamento-lg);
+}
+
+/* Cores específicas dos cards de ONGs */
+.card-ambiental {
+    border-top: 4px solid var(--cor-secundaria);
+}
+
+.card-ambiental .card-icon {
+    color: var(--cor-secundaria);
+}
+
+.card-educacional {
+    border-top: 4px solid var(--cor-educacao);
+}
+
+.card-educacional .card-icon {
+    color: var(--cor-educacao);
+}
+
+.card-saude {
+    border-top: 4px solid var(--cor-saude);
+}
+
+.card-saude .card-icon {
+    color: var(--cor-saude);
+}
+
+/* =============================================
+   ALERTAS E MENSAGENS
+   ============================================= */
+
+/* Alerta base */
+.alert {
+    padding: var(--espacamento-md);
+    border-radius: var(--raio-borda);
+    margin-bottom: var(--espacamento-lg);
+    border-left: 4px solid;
+    animation: slideIn var(--transicao-normal);
+}
+
+/* Alerta de sucesso */
+.alert-success {
+    background-color: #d1fae5;
+    border-color: var(--cor-sucesso);
+    color: #065f46;
+}
+
+/* Alerta de erro */
+.alert-error {
+    background-color: #fee2e2;
+    border-color: var(--cor-erro);
+    color: #991b1b;
+}
+
+/* Alerta de aviso */
+.alert-warning {
+    background-color: #fef3c7;
+    border-color: var(--cor-aviso);
+    color: #92400e;
+}
+
+/* Alerta de informação */
+.alert-info {
+    background-color: #dbeafe;
+    border-color: var(--cor-info);
+    color: #1e40af;
+}
+
+/* =============================================
+   MODAL (Janela popup)
+   ============================================= */
+
+/* Overlay do modal */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9998;
+    animation: fadeIn var(--transicao-normal);
+}
+
+/* Container do modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--cor-branco);
+    border-radius: var(--raio-borda-grande);
+    padding: var(--espacamento-2xl);
+    box-shadow: var(--sombra-grande);
+    z-index: 9999;
+    max-width: 500px;
+    width: 90%;
+    animation: slideDown var(--transicao-normal);
+}
+
+/* Quando o modal está ativo */
+.modal.ativo,
+.modal-overlay.ativo {
+    display: block;
+}
+
+/* Título do modal */
+.modal-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+    margin-bottom: var(--espacamento-lg);
+}
+
+/* Botões do modal */
+.modal-buttons {
+    display: flex;
+    gap: var(--espacamento-md);
+    margin-top: var(--espacamento-xl);
+}
+
+/* =============================================
+   TABELAS
+   ============================================= */
+
+/* Container da tabela (com scroll horizontal em mobile) */
+.table-container {
+    overflow-x: auto;
+    margin-top: var(--espacamento-xl);
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--cor-branco);
+    border-radius: var(--raio-borda);
+    overflow: hidden;
+}
+
+/* Cabeçalho da tabela */
+thead {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+}
+
+thead th {
+    padding: var(--espacamento-md);
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+/* Corpo da tabela */
+tbody td {
+    padding: var(--espacamento-md);
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =============================================
+   FILTROS
+   ============================================= */
+
+/* Container de filtros */
+.filtros-container {
+    background-color: #f9fafb;
+    padding: var(--espacamento-lg);
+    border-radius: var(--raio-borda);
+    margin-bottom: var(--espacamento-xl);
+    display: flex;
+    gap: var(--espacamento-md);
+    flex-wrap: wrap;
+}
+
+.filtros-container .form-group {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 0;
+}
+
+/* =============================================
+   DADOS PESSOAIS (com ícone de cadeado)
+   ============================================= */
+
+/* Container de campo com ícone */
+.field-with-icon {
+    position: relative;
+}
+
+.field-icon {
+    position: absolute;
+    right: var(--espacamento-md);
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.25rem;
+    color: var(--cor-texto-claro);
+    pointer-events: none;
+}
+
+input:disabled + .field-icon {
+    color: var(--cor-erro);
+}
+
+input:not(:disabled) + .field-icon {
+    color: var(--cor-sucesso);
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+
+footer {
+    background-color: var(--cor-texto);
+    color: var(--cor-branco);
+    text-align: center;
+    padding: var(--espacamento-xl) var(--espacamento-md);
+    margin-top: auto;
+}
+
+footer p {
+    color: #d1d5db;
+    margin: 0;
+}
+
+/* =============================================
+   ANIMAÇÕES
+   ============================================= */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* =============================================
+   LOADING SPINNER
+   ============================================= */
+
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* =============================================
+   RESPONSIVIDADE - MOBILE
+   ============================================= */
+
+@media (max-width: 768px) {
+    /* Ajustar header em mobile */
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    /* Menu mobile */
+    nav {
+        width: 100%;
+    }
+    
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+    }
+    
+    nav ul.ativo {
+        display: flex;
+    }
+    
+    nav ul li {
+        width: 100%;
+    }
+    
+    nav ul li a {
+        display: block;
+        padding: var(--espacamento-md);
+        border-radius: 0;
+    }
+    
+    .menu-toggle {
+        display: block;
+        align-self: flex-end;
+    }
+    
+    /* Ajustar tipografia */
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    /* Ajustar containers */
+    .container {
+        padding: var(--espacamento-lg);
+    }
+    
+    main {
+        padding: var(--espacamento-lg) var(--espacamento-md);
+    }
+    
+    /* Cards em coluna única */
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Filtros em coluna */
+    .filtros-container {
+        flex-direction: column;
+    }
+    
+    .filtros-container .form-group {
+        width: 100%;
+    }
+    
+    /* Modal em mobile */
+    .modal {
+        width: 95%;
+        padding: var(--espacamento-lg);
+    }
+    
+    /* Botões do modal em coluna */
+    .modal-buttons {
+        flex-direction: column;
+    }
+    
+    .modal-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* =============================================
+   RESPONSIVIDADE - TABLET
+   ============================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Cards em 2 colunas em tablet */
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =============================================
+   UTILITÁRIOS
+   ============================================= */
+
+/* Margin e padding utilities */
+.mt-1 { margin-top: var(--espacamento-sm); }
+.mt-2 { margin-top: var(--espacamento-md); }
+.mt-3 { margin-top: var(--espacamento-lg); }
+.mb-1 { margin-bottom: var(--espacamento-sm); }
+.mb-2 { margin-bottom: var(--espacamento-md); }
+.mb-3 { margin-bottom: var(--espacamento-lg); }
+
+/* Text utilities */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+/* Display utilities */
+.d-none { display: none; }
+.d-block { display: block; }
+.d-flex { display: flex; }
+
+/* Flex utilities */
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.align-center { align-items: center; }
+.flex-wrap { flex-wrap: wrap; }
+.gap-1 { gap: var(--espacamento-sm); }
+.gap-2 { gap: var(--espacamento-md); }
+.gap-3 { gap: var(--espacamento-lg); }
+
+/* =============================================
+   FIM DO ARQUIVO
+   ============================================= */

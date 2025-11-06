@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="login.html" class="btn-destaque">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="form-container">
+            <div class="container">
+                <h1 class="text-center">📝 Cadastro</h1>
+                <p class="text-center">Preencha seus dados para criar sua conta</p>
+                
+                <div id="alertContainer"></div>
+                
+                <form id="formCadastro">
+                    <div class="form-group">
+                        <label for="nomeCompleto">Nome Completo *</label>
+                        <input type="text" id="nomeCompleto" required placeholder="Digite seu nome completo">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" required placeholder="seu@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="senha">Senha *</label>
+                        <input type="password" id="senha" required placeholder="Mínimo 6 caracteres">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="celular">Celular *</label>
+                        <input type="tel" id="celular" required placeholder="(11) 98765-4321">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cidade">Cidade *</label>
+                        <input type="text" id="cidade" required placeholder="Sua cidade">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="endereco">Endereço *</label>
+                        <input type="text" id="endereco" required placeholder="Rua, número">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bairro">Bairro *</label>
+                        <input type="text" id="bairro" required placeholder="Seu bairro">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block" id="btnCadastrar">
+                        Cadastrar
+                    </button>
+                </form>
+                
+                <p class="text-center mt-3">
+                    Já tem uma conta? 
+                    <a href="login.html" style="color: var(--cor-primaria); font-weight: 600;">
+                        Faça login
+                    </a>
+                </p>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/cadastro.js"></script>
+</body>
+</html>

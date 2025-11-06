@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Dados - ONG-SP</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">🤝 ONG-SP</a>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav>
+                <ul id="menuNav">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="ong_ambiental.html">Ambiental</a></li>
+                    <li><a href="ong_educacional.html">Educacional</a></li>
+                    <li><a href="ong_saude.html">Saúde</a></li>
+                    <li><a href="dados_pessoais.html">Meus Dados</a></li>
+                    <li><a href="adm.html" id="linkAdmin" style="display: none;">Administrador</a></li>
+                    <li><a href="#" class="btn-destaque" id="btnLoginHeader">Sair</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="form-container">
+            <div class="container">
+                <h1 class="text-center">👤 Meus Dados Pessoais</h1>
+                
+                <div id="alertContainer"></div>
+                
+                <form id="formDados">
+                    <div class="form-group">
+                        <label for="nomeCompleto">Nome Completo</label>
+                        <div class="field-with-icon">
+                            <input type="text" id="nomeCompleto" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <div class="field-with-icon">
+                            <input type="email" id="email" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="celular">Celular</label>
+                        <div class="field-with-icon">
+                            <input type="tel" id="celular" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="cidade">Cidade</label>
+                        <div class="field-with-icon">
+                            <input type="text" id="cidade" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="endereco">Endereço</label>
+                        <div class="field-with-icon">
+                            <input type="text" id="endereco" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bairro">Bairro</label>
+                        <div class="field-with-icon">
+                            <input type="text" id="bairro" disabled>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="ong">ONG Inscrita</label>
+                        <div class="field-with-icon">
+                            <select id="ong" disabled>
+                                <option value="">Nenhuma ONG selecionada</option>
+                                <option value="Ong Ambiental">Ong Ambiental</option>
+                                <option value="Ong Educacional">Ong Educacional</option>
+                                <option value="Ong Saúde">Ong Saúde</option>
+                            </select>
+                            <span class="field-icon">🔒</span>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="btn btn-secondary btn-block" id="btnEditar">
+                        🔓 Editar Dados Pessoais
+                    </button>
+                    
+                    <button type="submit" class="btn btn-success btn-block" id="btnSalvar" style="display: none;">
+                        💾 Salvar Alterações
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 ONG-SP. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/dados_pessoais.js"></script>
+</body>
+</html>
